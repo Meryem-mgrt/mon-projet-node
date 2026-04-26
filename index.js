@@ -1,4 +1,5 @@
 // addition(a, b) -> retourne la somme de a et b
+// addition(a, b) -> retourne la somme de a et b
 function addition(a, b) {
   const x = Number(a), y = Number(b);
   if (Number.isNaN(x) || Number.isNaN(y)) return 0;
