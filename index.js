@@ -1,4 +1,5 @@
 // addition(a, b) -> retourne la somme de a et b
+// addition(a, b) -> retourne la somme de a et b
 function addition(a, b) {
   return a + b;
 }
